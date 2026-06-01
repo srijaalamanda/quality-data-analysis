@@ -1,0 +1,200 @@
+| Date       | Product | Production_Line | Defect_Type  | Defect_Count | Root_Cause |
+| ---------- | ------- | --------------- | ------------ | ------------ | ---------- |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
+| 01-01-2025 | Mobile  | Line A          | Scratch      | 10           | Handling   |
+| 02-01-2025 | Mobile  | Line B          | Crack        | 5            | Material   |
+| 03-01-2025 | Laptop  | Line A          | Missing Part | 8            | Assembly   |
